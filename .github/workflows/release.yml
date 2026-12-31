@@ -21,7 +21,6 @@ jobs:
       contents: write
       pull-requests: write
       issues: write # release-please labels its pull request
-      actions: write # to start CI below
     outputs:
       released: ${{ steps.release.outputs.release_created }}
       tag: ${{ steps.release.outputs.tag_name }}
@@ -31,13 +30,6 @@ jobs:
         with:
           config-file: release-please-config.json
           manifest-file: .release-please-manifest.json
-      # GitHub doesn't run CI on pull requests opened by a workflow, so start it by hand.
-      - name: Run CI on the release pull request
-        if: steps.release.outputs.pr
-        env:
-          GH_TOKEN: ${{ github.token }}
-          BRANCH: ${{ fromJSON(steps.release.outputs.pr || '{}').headBranchName }}
-        run: gh workflow run ci.yml --repo "$GITHUB_REPOSITORY" --ref "$BRANCH"
 
   publish:
     name: Attach installer

@@ -45,4 +45,4 @@ Anything that touches approvals needs extra care: the plugin must never answer a
 
 ## Releases
 
-Each merge to `main` updates a pull request titled `chore(main): release x.y.z`, with the changelog. When a maintainer merges it, GitHub tags the version, publishes a release and attaches the installer. Nobody edits version numbers by hand.
+Each merge to `main` updates a pull request titled `chore(main): release x.y.z`, with the changelog. GitHub holds CI on that pull request until a maintainer chooses **Approve workflows to run**. Once it passes and the maintainer merges it, GitHub tags the version, publishes a release and attaches the installer. Nobody edits version numbers by hand.
