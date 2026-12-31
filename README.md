@@ -28,6 +28,21 @@ A Stream Deck plugin for [Claude Code](https://code.claude.com). See what each s
 
 You need macOS 13 or later, Stream Deck 7.6 or later, and Claude Code.
 
+### Let Claude do it
+
+Paste this into a Claude Code session on your Mac:
+
+```text
+Install Session Deck, a Stream Deck plugin for Claude Code, on this Mac.
+Download the instructions with curl and read all of them before you start:
+https://raw.githubusercontent.com/ravipiplani/session-deck/main/docs/agent-install.md
+Follow them step by step, and ask me before you change any settings.
+```
+
+Claude installs the plugin, offers to turn on the answer buttons, and tells you how to place the keys. You can [read the instructions](docs/agent-install.md) it follows first.
+
+### Do it yourself
+
 1. Download `io.github.ravipiplani.session-deck.streamDeckPlugin` from the [latest release](https://github.com/ravipiplani/session-deck/releases/latest) and open it.
 2. In the Stream Deck app, find **Session Deck** in the list of actions. Drag **Session** onto as many keys as you like: each key shows one session. Add **Alert** and **Sound** wherever you want them.
 3. For the answer buttons, add this to `~/.claude/settings.json`. If you already have a `hooks` section, add `PermissionRequest` inside it.
