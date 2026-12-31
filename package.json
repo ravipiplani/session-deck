@@ -1,0 +1,21 @@
+{
+  "name": "session-deck",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Stream Deck plugin for Claude Code sessions: status, alerts, and answers from the keys.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Ravi Piplani",
+  "repository": { "type": "git", "url": "git+https://github.com/ravipiplani/session-deck.git" },
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "test": "node --test \"test/*.test.js\"",
+    "validate": "streamdeck validate io.github.ravipiplani.session-deck.sdPlugin",
+    "build": "node scripts/build.js",
+    "preview": "node scripts/preview.js"
+  },
+  "devDependencies": {
+    "@elgato/cli": "1.10.8",
+    "ws": "8.23.4"
+  }
+}

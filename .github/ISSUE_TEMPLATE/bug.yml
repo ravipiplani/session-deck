@@ -1,0 +1,25 @@
+name: Something isn't working
+description: Report a bug
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      description: Please leave out private session names and commands.
+    validations: { required: true }
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      placeholder: Session Deck 1.0.0, Stream Deck 8.0, Claude Code 2.1.358, macOS 27
+    validations: { required: true }
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where was the session running?
+      options: [Terminal, Claude desktop app, Conductor, Somewhere else]
+    validations: { required: true }
+  - type: input
+    id: deck
+    attributes: { label: Stream Deck model }

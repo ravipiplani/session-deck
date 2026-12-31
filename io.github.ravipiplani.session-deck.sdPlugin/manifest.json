@@ -1,0 +1,90 @@
+{
+  "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+  "UUID": "io.github.ravipiplani.session-deck",
+  "Name": "Session Deck",
+  "Description": "See your local Claude Code sessions on a Stream Deck, get told when one needs you, and answer it from the keys. Unofficial.",
+  "Author": "Ravi Piplani",
+  "Version": "0.0.0.0",
+  "SDKVersion": 2,
+  "Icon": "imgs/plugin",
+  "Category": "Session Deck",
+  "CategoryIcon": "imgs/action",
+  "CodePath": "bin/plugin.js",
+  "Nodejs": {
+    "Version": "24"
+  },
+  "Software": {
+    "MinimumVersion": "7.6"
+  },
+  "OS": [
+    {
+      "Platform": "mac",
+      "MinimumVersion": "13"
+    }
+  ],
+  "Actions": [
+    {
+      "Name": "Session",
+      "UUID": "io.github.ravipiplani.session-deck.slot",
+      "Icon": "imgs/action",
+      "Tooltip": "One Claude Code session. Press to open it. Hold to answer one that is waiting, or to clear a finished one.",
+      "Controllers": [
+        "Keypad"
+      ],
+      "UserTitleEnabled": false,
+      "States": [
+        {
+          "Image": "imgs/key",
+          "ShowTitle": false
+        }
+      ]
+    },
+    {
+      "Name": "Alert",
+      "UUID": "io.github.ravipiplani.session-deck.alert",
+      "Icon": "imgs/action",
+      "Tooltip": "Flashes when any Claude Code session needs you. Press to open it. When nothing is waiting, hold to clear all finished ones.",
+      "Controllers": [
+        "Keypad"
+      ],
+      "UserTitleEnabled": false,
+      "States": [
+        {
+          "Image": "imgs/key",
+          "ShowTitle": false
+        }
+      ]
+    },
+    {
+      "Name": "Sound",
+      "UUID": "io.github.ravipiplani.session-deck.sound",
+      "Icon": "imgs/action",
+      "Tooltip": "Turns the session sounds on or off.",
+      "Controllers": [
+        "Keypad"
+      ],
+      "UserTitleEnabled": false,
+      "States": [
+        {
+          "Image": "imgs/key",
+          "ShowTitle": false
+        }
+      ]
+    },
+    {
+      "Name": "Summary",
+      "UUID": "io.github.ravipiplani.session-deck.summary",
+      "Icon": "imgs/action",
+      "Tooltip": "Sessions, time and Claude usage on the Neo's small screen.",
+      "Controllers": [
+        "Neo"
+      ],
+      "States": [
+        {
+          "Image": "imgs/key"
+        }
+      ]
+    }
+  ],
+  "URL": "https://github.com/ravipiplani/session-deck"
+}
